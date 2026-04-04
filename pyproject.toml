@@ -1,0 +1,16 @@
+[project]
+name = "pytorch-fastapi-classifier"
+version = "1.0.0"
+description = "Product image classification microservice with active learning and CLIP zero-shot fallback"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn>=0.30.0",
+    "python-multipart>=0.0.9",
+    "torch>=2.3.0",
+    "torchvision>=0.18.0",
+    "transformers>=4.41.0",
+    "Pillow>=10.3.0",
+    "pydantic>=2.7.0",
+]
